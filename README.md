@@ -22,7 +22,7 @@ System Requirement
 
 Installation
 ============
-[Download by Contact]: https://sensoranalyticsaus.github.io/assets/html/va-download.html
+[Download by Contact](https://sensoranalyticsaus.github.io/assets/html/va-download.html)
 - S-BigVA VM can be [Downloaded by Contact]. The VM's login and samba login are both the same. Username: saauser password: saauserV7 
 - Double clicking on the downloaded bigva*.ova distro file will import the VM into VirtualBox, process may take several minutes to few hours depending on the cpu-speed of the host PC. 
 - Adjust memory according to the host PC from the VM Settings (System menu). Allocate 4GB to this VM for an 8GB memory computer.
